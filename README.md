@@ -1,16 +1,53 @@
-## Hi there 👋
+### Hej, jag heter Shafiq Sharifi! 👋
 
-<!--
-**shafiq-sharifi/shafiq-sharifi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Om mig
 
-Here are some ideas to get you started:
+Jag studerar till systemutvecklare inom .NET på Handelsakademin i Göteborg (2026–2028).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Jag har ett stort intresse för programmering, systemutveckling, databaser och problemlösning. Mitt mål är att utveckla användarvänliga, säkra och effektiva system.
+
+## Tekniska kunskaper
+
+- C# och .NET
+- Objektorienterad programmering (OOP)
+- LINQ
+- SQL och SQL Server
+- FluentValidation
+- Enhetstester med xUnit
+- JSON och filhantering
+- Git och GitHub
+- GitHub Actions (CI/CD)
+- Spectre.Console
+
+## Utvecklingsverktyg
+
+- Visual Studio
+- Visual Studio Code
+- SQL Server Management Studio (SSMS)
+- GitHub
+
+## Mina projekt
+
+### [FluentValidation Lab](https://github.com/shafiq-sharifi/fluentvalidation-lab)
+
+Fem valideringsövningar i C# och .NET 10 med FluentValidation, 126 godkända automatiserade tester och GitHub Actions.
+
+### [Job Application Tracker](https://github.com/shafiq-sharifi/JobApplicationTracker)
+
+En konsolapplikation för att hantera jobbansökningar med C#, OOP, LINQ och JSON.
+
+### [Bokstugan](https://github.com/PalashZ/BokstuganApp)
+
+Ett bibliotekssystem utvecklat som grupparbete med C#, Spectre.Console och GitHub. Jag har bland annat arbetat med boksökning, loggning och lässtatus.
+
+## Mina framtida mål
+
+- Fördjupa mina kunskaper inom C# och .NET.
+- Utveckla mina kunskaper inom databaser och backendutveckling.
+- Utveckla moderna webbapplikationer och API:er.
+- Hitta en utvecklande LIA-plats inom systemutveckling.
+- Arbeta som professionell .NET-systemutvecklare.
+
+---
+
+Tack för att du besöker min GitHub-profil!
