@@ -40,6 +40,14 @@ En konsolapplikation för att hantera jobbansökningar med C#, OOP, LINQ och JSO
 
 Ett bibliotekssystem utvecklat som grupparbete med C#, Spectre.Console och GitHub. Jag har bland annat arbetat med boksökning, loggning och lässtatus.
 
+### [OOP Bank Project](https://github.com/shafiq-sharifi/OOPBankProject)
+
+Ett banksystem utvecklat i C# och .NET med fokus på
+objektorienterad programmering (OOP) och dess fyra
+grundprinciper: inkapsling, arv, polymorfism och
+abstraktion. Projektet använder även Git, branches
+och Pull Requests.
+
 ## Mina framtida mål
 
 - Fördjupa mina kunskaper inom C# och .NET.
